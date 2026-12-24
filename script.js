@@ -1,14 +1,15 @@
 // Add photos or MP4/WebM motion memories here.
 const memories = [
-  { type: "video", src: "videos/motion-01.mp4", mimeType: "video/mp4", poster: "images/memory-upload-01.jpg", caption: "September: all together" },
-  { type: "video", src: "videos/motion-02.mp4", mimeType: "video/mp4", poster: "images/memory-upload-02.jpg", caption: "One more staircase group" },
-  { type: "video", src: "videos/motion-03.mp4", mimeType: "video/mp4", poster: "images/memory-upload-03.jpg", caption: "Our class, up close" },
-  { type: "video", src: "videos/motion-04.mp4", mimeType: "video/mp4", poster: "images/memory-upload-04.jpg", caption: "A pose and a few laughs" },
-  { type: "video", src: "videos/motion-05.mp4", mimeType: "video/mp4", poster: "images/memory-upload-05.jpg", caption: "October: caught on camera" },
-  { image: "images/memory-class-portrait.jpg", caption: "Our class, all here" },
-  { image: "images/memory-class-event.jpg", caption: "A day to celebrate" },
-  { image: "images/memory-class-fun.jpg", caption: "The fun between the poses" },
-  { image: "images/memory-holiday.jpg", caption: "Together for the holidays" },
+  { type: "video", src: "2026_09_30_10_40_20_IMG_0696.MOV", mimeType: "video/quicktime", poster: "2026_11_12_13_05_45_IMG_2873.JPEG", caption: "September: all together" },
+  { type: "video", src: "2026_09_30_10_40_32_IMG_0698.MOV", mimeType: "video/quicktime", poster: "2026_11_12_13_05_52_IMG_2872.JPEG", caption: "One more staircase group" },
+  { type: "video", src: "2026_09_30_10_42_07_IMG_0702.MOV", mimeType: "video/quicktime", poster: "2026_11_12_13_08_59_IMG_2881.JPEG", caption: "Our class, up close" },
+  { type: "video", src: "2026_09_30_10_42_19_IMG_0706.MOV", mimeType: "video/quicktime", poster: "2026_11_24_12_32_15_IMG_3257.JPEG", caption: "A pose and a few laughs" },
+  { type: "video", src: "2026_10_09_11_53_12_IMG_1182.MOV", mimeType: "video/quicktime", poster: "2026_12_15_22_54_21_IMG_4721.JPEG", caption: "October: caught on camera" },
+  { image: "2026_11_12_13_05_45_IMG_2873.JPEG", caption: "Our class, all here" },
+  { image: "2026_11_12_13_05_52_IMG_2872.JPEG", caption: "A proud class gathering" },
+  { image: "2026_11_12_13_08_59_IMG_2881.JPEG", caption: "The fun between the poses" },
+  { image: "2026_11_24_12_32_15_IMG_3257.JPEG", caption: "A day to celebrate" },
+  { image: "2026_12_15_22_54_21_IMG_4721.JPEG", caption: "Together for the holidays" },
 ];
 
 const gallery = document.querySelector("#gallery-grid");

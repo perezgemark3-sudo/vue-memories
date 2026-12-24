@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="800" y1="0" x2="800" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1b382b"/><stop offset=".58" stop-color="#14291f"/><stop offset="1" stop-color="#0c1c16"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 645 -790 0 1050 220)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d5b879" stop-opacity=".2"/><stop offset="1" stop-color="#d5b879" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tree" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#385844"/><stop offset="1" stop-color="#10241b"/>
+    </linearGradient>
+    <pattern id="grain" width="160" height="160" patternUnits="userSpaceOnUse">
+      <circle cx="13" cy="23" r="1" fill="#fff" opacity=".14"/><circle cx="87" cy="69" r="1" fill="#fff" opacity=".12"/>
+      <circle cx="135" cy="137" r="1" fill="#fff" opacity=".13"/><circle cx="49" cy="121" r="1" fill="#fff" opacity=".1"/>
+    </pattern>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1600v1000H0z"/>
+  <path fill="url(#glow)" d="M0 0h1600v1000H0z"/>
+  <circle cx="1150" cy="223" r="132" fill="#e4d2a9" opacity=".12"/>
+  <circle cx="1150" cy="223" r="103" fill="#e4d2a9" opacity=".09"/>
+  <path d="M0 713c199-75 329-87 487-17 172-118 323-125 482-32 174-92 383-95 631 45v291H0V713Z" fill="#12271e"/>
+  <path d="m122 1000 140-624 143 624H122Z" fill="url(#tree)"/><path d="m169 738 93-362 95 362H169Z" fill="#294533"/>
+  <path d="m215 557 47-181 49 181h-96Z" fill="#496047"/>
+  <path d="m340 1000 183-787 183 787H340Z" fill="url(#tree)"/><path d="m400 664 123-451 124 451H400Z" fill="#294533"/>
+  <path d="m451 467 72-254 75 254H451Z" fill="#496047"/>
+  <path d="m1041 1000 155-659 153 659h-308Z" fill="url(#tree)"/><path d="m1093 726 103-385 104 385h-207Z" fill="#294533"/>
+  <path d="m1135 535 61-194 63 194h-124Z" fill="#496047"/>
+  <path d="m1324 1000 142-568 134 568h-276Z" fill="url(#tree)"/><path d="m1370 757 96-325 91 325h-187Z" fill="#294533"/>
+  <path d="m1411 594 55-162 48 162h-103Z" fill="#496047"/>
+  <path d="M0 846c236-104 411-79 608 15 190-87 346-72 519 8 179-91 320-102 473-20v151H0V846Z" fill="#0d1f17"/>
+  <path fill="url(#grain)" d="M0 0h1600v1000H0z"/>
+  <g fill="#f3ead4" opacity=".7">
+    <circle cx="184" cy="195" r="2"/><circle cx="413" cy="118" r="1.5"/><circle cx="741" cy="182" r="2"/>
+    <circle cx="906" cy="104" r="1.5"/><circle cx="1355" cy="150" r="2"/><circle cx="1512" cy="282" r="1.5"/>
+    <circle cx="817" cy="351" r="1.5"/><circle cx="1001" cy="312" r="1.5"/><circle cx="622" cy="91" r="1"/>
+  </g>
+</svg>
