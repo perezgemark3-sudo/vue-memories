@@ -1,6 +1,6 @@
 # 12 ICT VUE Christmas Memories
 
-A responsive, static Christmas scrapbook for 12 ICT VUE. It includes a school-year timeline, separate Digital Poster Making Contest and TaskMate startup-and-hackathon highlights, award and student-work photos, a Live Photo gallery, a motivational message, a note of appreciation for Ma’am Irene De Guzman, and a closing message for the class.
+A responsive, static Christmas scrapbook for 12 ICT VUE. It includes a school-year timeline, Digital Poster Making Contest highlights, the separate TaskMate startup video pitch (not selected for the Top 7; team members Alexa Acosta, Gemark Perez, and pitcher William Zendricl Tubera from Grade 11 STEM), and a third-place hackathon finish (Gemark Perez, Xyza Nerveza, and Joemarie Parohinog), along with class photos, a Live Photo gallery, and Christmas messages.
 
 ## Run locally
 
@@ -31,7 +31,7 @@ MP4 example:
 
 For WebM, use a `.webm` file and set `mimeType` to `"video/webm"`. Gallery videos are muted, loop, play inline, and start while visible; their poster image appears before playback. The lightbox can display both photos and motion memories.
 
-The adviser section uses the supplied portrait at `images/adviser-irene.jpg`. The supplied Vue.js logo at `images/vue-logo.png` is used for the favicon and page branding.
+The existing page branding uses `logo.png` from the project root, and the adviser portrait is `728226330_1720156732662951_6120413907544491593_n.jpg`. Keep these paths relative if you replace either file.
 
 ## Music
 
@@ -41,10 +41,10 @@ The unrelated local upload `Bleachers - Isimo (Lyrics).mp3` is intentionally exc
 
 ## GitHub Pages
 
-The included `.github/workflows/pages.yml` deploys the repository root to GitHub Pages whenever a commit is pushed to `main`. The existing repository is [perezgemark3-sudo/12-ict-vue-christmas-memories](https://github.com/perezgemark3-sudo/12-ict-vue-christmas-memories).
+The project is published from the `main` branch of [perezgemark3-sudo/vue-memories](https://github.com/perezgemark3-sudo/vue-memories). The public website is [https://perezgemark3-sudo.github.io/vue-memories/](https://perezgemark3-sudo.github.io/vue-memories/). GitHub Pages handles deployment; check the repository’s **Actions** tab after pushing a change.
 
-1. In the repository, open **Settings → Pages** and choose **GitHub Actions** as the build and deployment source if it is not already selected.
-2. From this project folder, commit and push changes to `main`:
+1. If Pages has not been configured, open **Settings → Pages** and select **GitHub Actions** as the build and deployment source.
+2. Commit and push changes to `main`:
 
    ```sh
    git add .
@@ -52,9 +52,9 @@ The included `.github/workflows/pages.yml` deploys the repository root to GitHub
    git push origin main
    ```
 
-3. Open the **Actions** tab and wait for **Deploy to GitHub Pages** to finish. The site URL is `https://perezgemark3-sudo.github.io/12-ict-vue-christmas-memories/`.
+3. Open **Actions** and wait for the Pages deployment to finish.
 
-All site styles, scripts, images, and videos use relative paths, so they work from a GitHub Pages project URL as well as when opened locally. Original camera uploads in the project root are excluded from Git; the browser-ready JPEG and MP4 files in `images/` and `videos/` are the assets the site uses.
+The current page references media by relative paths from the project root, so those files also load under the `/vue-memories/` Pages path. New media can be organized under `images/` and `videos/` and added to `script.js` using those relative paths.
 
 ## Before making the site public
 
