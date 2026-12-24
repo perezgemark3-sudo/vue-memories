@@ -1,12 +1,12 @@
 // Add photos or motion memories here.
 const memories = [
   { type: "video", src: "2026_09_30_10_40_20_IMG_0696.MOV", mimeType: "video/quicktime", poster: "2026_11_18_17_18_41_IMG_3117.JPG", fallbackCaption: "Hackathon recognition", caption: "September: all together" },
-  { type: "video", src: "2026_09_30_10_40_32_IMG_0698.MOV", mimeType: "video/quicktime", poster: "2026_11_15_09_42_44_IMG_2952.JPG", fallbackCaption: "A proud moment with our recognition", caption: "One more staircase group" },
+  { type: "video", src: "2026_09_30_10_40_32_IMG_0698.MOV", mimeType: "video/quicktime", poster: "2026_11_15_09_42_44_IMG_2952.JPG", fallbackCaption: "A proud moment with the recognition they earned", caption: "A proud moment with the recognition they earned" },
   { type: "video", src: "2026_09_30_10_42_07_IMG_0702.MOV", mimeType: "video/quicktime", poster: "2026_11_18_17_19_12_IMG_3118.JPG", fallbackCaption: "TaskMate and its project display", caption: "Our class, up close" },
   { type: "video", src: "2026_09_30_10_42_19_IMG_0706.MOV", mimeType: "video/quicktime", poster: "2026_12_24_23_03_29_IMG_4790.JPG", fallbackCaption: "Digital poster contest results", caption: "A pose and a few laughs" },
   { type: "video", src: "2026_10_09_11_53_12_IMG_1182.MOV", mimeType: "video/quicktime", poster: "2026_12_24_23_03_37_IMG_4791.JPG", fallbackCaption: "Creative work about Filipino identity", caption: "October: caught on camera" },
-  { image: "2026_11_12_13_05_45_IMG_2873.JPEG", caption: "Our class, all here" },
-  { image: "2026_11_12_13_05_52_IMG_2872.JPEG", caption: "A proud class gathering" },
+  { image: "2026_11_12_13_05_45_IMG_2873.JPEG", caption: "Everyone's here—no one absent" },
+  { image: "2026_11_12_13_05_52_IMG_2872.JPEG", caption: "Class Picture" },
   { image: "2026_11_12_13_08_59_IMG_2881.JPEG", caption: "The fun between the poses" },
   { image: "2026_11_24_12_32_15_IMG_3257.JPEG", caption: "A day to celebrate" },
   { image: "2026_12_15_22_54_21_IMG_4721.JPEG", caption: "Together for the holidays" },
